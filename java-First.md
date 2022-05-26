@@ -1,0 +1,1 @@
+Create the Project/Create the endpoint/Mark wit# h JAXB annotation / Mark with JAX-ws annotation /Create config class/ Run app
